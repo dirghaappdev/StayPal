@@ -1,0 +1,22 @@
+# OS / Editor
+.DS_Store
+
+# Python / FastAPI Backend
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+backend/.pytest_cache/
+.pytest_cache/
+backend/.env
+backend/*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Next.js Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/tsconfig.tsbuildinfo
+frontend/next-env.d.ts
